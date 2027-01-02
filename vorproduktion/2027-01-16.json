@@ -1,0 +1,863 @@
+{
+  "datum": "2027-01-16",
+  "status": "vorproduziert",
+  "freigabeBetreiber": false,
+  "liveVerknuepft": false,
+  "vorproduktionStatus": "review",
+  "kostenPolicy": {
+    "textUndFaktencheckUsd": 0,
+    "bildgenerierungUsd": 0,
+    "providerKostenUsd": 0,
+    "piperOffline": true,
+    "coverbilder": false,
+    "autorUsd": 0,
+    "faktencheckUsd": 0,
+    "sonstigeTextKiUsd": 0,
+    "bildgenerierungErlaubt": false,
+    "bildkostenUsd": 0,
+    "bilderStatus": "bewusst-ausgelassen"
+  },
+  "plan": {
+    "beitraege": [
+      {
+        "slot": "b1",
+        "zeit": "08:00",
+        "format": "klausurtechnik",
+        "themaId": "methodik-936",
+        "themaTitel": "Die vier Auslegungsmethoden sicher anwenden",
+        "fach": "methodik",
+        "klausur": 0
+      },
+      {
+        "slot": "b2",
+        "zeit": "12:30",
+        "format": "spickzettel",
+        "themaId": "assessorz-821",
+        "themaTitel": "Welchen Prüfungsumfang hat die Berufung?",
+        "fach": "assessorz",
+        "klausur": 1
+      },
+      {
+        "slot": "b3",
+        "zeit": "17:30",
+        "format": "reel",
+        "themaId": "mindset-1",
+        "themaTitel": null,
+        "lang": false
+      }
+    ],
+    "stories": [
+      {
+        "slot": "s4",
+        "zeit": "07:11",
+        "art": "frage",
+        "themaId": "bgbat-432"
+      },
+      {
+        "slot": "s5",
+        "zeit": "07:11",
+        "art": "antwort",
+        "themaId": "bgbat-432"
+      },
+      {
+        "slot": "s1",
+        "zeit": "08:00",
+        "art": "teaser",
+        "beitragSlot": "b1",
+        "status": "aus-beitrag-ableitbar"
+      },
+      {
+        "slot": "s6",
+        "zeit": "11:51",
+        "art": "norm",
+        "themaId": "bereich-211"
+      },
+      {
+        "slot": "s2",
+        "zeit": "12:30",
+        "art": "teaser",
+        "beitragSlot": "b2",
+        "status": "aus-beitrag-ableitbar"
+      },
+      {
+        "slot": "s7",
+        "zeit": "14:21",
+        "art": "begriff",
+        "themaId": "stpo-771"
+      },
+      {
+        "slot": "s8",
+        "zeit": "16:54",
+        "art": "fehler",
+        "themaId": "strafat-922"
+      },
+      {
+        "slot": "s3",
+        "zeit": "17:30",
+        "art": "teaser",
+        "beitragSlot": "b3",
+        "status": "aus-beitrag-ableitbar"
+      },
+      {
+        "slot": "s9",
+        "zeit": "19:27",
+        "art": "tipp",
+        "themaId": "famerb-258"
+      }
+    ]
+  },
+  "planHinweise": {
+    "b1": {
+      "format": "klausurtechnik",
+      "themaId": "methodik-936",
+      "poolTitel": "Die vier Auslegungsmethoden sicher anwenden",
+      "fach": "methodik",
+      "fachLabel": "Klausur- und Lernmethodik",
+      "klausur": 0,
+      "normen": [],
+      "typ": "schema",
+      "streitImPool": false,
+      "frueherVerwendet": [
+        "2026-11-01",
+        "2027-01-02"
+      ]
+    },
+    "b2": {
+      "format": "spickzettel",
+      "themaId": "assessorz-821",
+      "poolTitel": "Welchen Prüfungsumfang hat die Berufung?",
+      "fach": "assessorz",
+      "fachLabel": "Zivilrechtliche Assessorklausur",
+      "klausur": 1,
+      "normen": [
+        "§ 513 ZPO",
+        "§ 529 ZPO",
+        "§ 531 ZPO"
+      ],
+      "typ": "schema",
+      "streitImPool": false,
+      "frueherVerwendet": [
+        "2026-11-03",
+        "2027-01-03"
+      ]
+    },
+    "b3": {
+      "format": "reel",
+      "themaId": "mindset-1",
+      "poolTitel": null,
+      "fachLabel": "Examenswissen",
+      "normen": [],
+      "typ": null,
+      "streitImPool": false,
+      "reelLang": false,
+      "frueherVerwendet": [
+        "2026-09-26",
+        "2026-11-21"
+      ]
+    },
+    "s4": {
+      "art": "frage",
+      "themaId": "bgbat-432",
+      "poolTitel": "Stellvertretung: eigene Willenserklärung, Offenkundigkeit, Vertretungsmacht",
+      "fach": "bgbat",
+      "fachLabel": "BGB Allgemeiner Teil",
+      "klausur": 1,
+      "normen": [
+        "§§ 164 ff. BGB"
+      ],
+      "typ": "quiz",
+      "streitImPool": false,
+      "frueherVerwendet": []
+    },
+    "s5": {
+      "art": "antwort",
+      "themaId": "bgbat-432",
+      "poolTitel": "Stellvertretung: eigene Willenserklärung, Offenkundigkeit, Vertretungsmacht",
+      "fach": "bgbat",
+      "fachLabel": "BGB Allgemeiner Teil",
+      "klausur": 1,
+      "normen": [
+        "§§ 164 ff. BGB"
+      ],
+      "typ": "quiz",
+      "streitImPool": false,
+      "frueherVerwendet": []
+    },
+    "s6": {
+      "art": "norm",
+      "themaId": "bereich-211",
+      "poolTitel": "Wann greift die Nichtleistungskondiktion?",
+      "fach": "bereich",
+      "fachLabel": "Bereicherungsrecht",
+      "klausur": 1,
+      "normen": [
+        "§ 812 Abs. 1 S. 1 Alt. 2 BGB"
+      ],
+      "typ": "modul",
+      "streitImPool": false,
+      "frueherVerwendet": []
+    },
+    "s7": {
+      "art": "begriff",
+      "themaId": "stpo-771",
+      "poolTitel": "Durchsuchung beim Beschuldigten",
+      "fach": "stpo",
+      "fachLabel": "Strafprozessrecht",
+      "klausur": 2,
+      "normen": [
+        "§ 102 StPO"
+      ],
+      "typ": "karteikarte",
+      "streitImPool": false,
+      "frueherVerwendet": []
+    },
+    "s8": {
+      "art": "fehler",
+      "themaId": "strafat-922",
+      "poolTitel": "Erfolgsqualifizierter Versuch und versuchte Erfolgsqualifikation: Was ist strafbar?",
+      "fach": "strafat",
+      "fachLabel": "Strafrecht AT",
+      "klausur": 2,
+      "normen": [
+        "§ 18 StGB",
+        "§ 11 Abs. 2 StGB",
+        "§ 227 StGB"
+      ],
+      "typ": "begriff",
+      "streitImPool": false,
+      "frueherVerwendet": [
+        "2026-11-14"
+      ]
+    },
+    "s9": {
+      "art": "tipp",
+      "themaId": "famerb-258",
+      "poolTitel": "Wie ist die gesetzliche Erbfolge aufgebaut?",
+      "fach": "famerb",
+      "fachLabel": "Familien- und Erbrecht",
+      "klausur": 1,
+      "normen": [
+        "§ 1924 BGB",
+        "§ 1925 BGB",
+        "§ 1931 BGB"
+      ],
+      "typ": "modul",
+      "streitImPool": false,
+      "frueherVerwendet": [
+        "2026-10-03"
+      ]
+    }
+  },
+  "inhalte": {
+    "b1": {
+      "format": "klausurtechnik",
+      "fach": "methodik",
+      "klausur": 0,
+      "fachLabel": "Klausur- und Lernmethodik",
+      "themaId": "methodik-936",
+      "slug": "2027-01-16-b1",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Ist der Hund eine Sache? Auslegung in vier Zügen",
+          "titelZeilen": [
+            "Ist der Hund eine",
+            "Sache? Auslegung",
+            "in vier Zügen"
+          ],
+          "coverBadge": "Klausurtechnik",
+          "coverText": "Methoden als Argumente",
+          "coverBildAuslassen": true
+        },
+        {
+          "art": "text",
+          "titel": "Die Frage",
+          "text": "A nimmt den Hund seines Nachbarn N mit, um ihn zu behalten. § 242 StGB verlangt eine fremde bewegliche „Sache“. Aber § 90a S. 1 BGB sagt: Tiere sind keine Sachen. Ein echtes Auslegungsproblem – also gehst du die Methoden sichtbar durch."
+        },
+        {
+          "art": "schritte",
+          "titel": "Die vier Züge am Beispiel",
+          "schritte": [
+            {
+              "titel": "Wortlaut",
+              "text": "Sache im natürlichen Sinn ist jeder körperliche Gegenstand. Ein Hund fällt darunter."
+            },
+            {
+              "titel": "Systematik",
+              "text": "§ 90a BGB betrifft das Zivilrecht und ordnet selbst an, die Vorschriften über Sachen entsprechend anzuwenden (S. 3)."
+            },
+            {
+              "titel": "Historie",
+              "text": "§ 90a BGB sollte die Stellung des Tieres betonen, nicht den Eigentumsschutz schwächen. Nur anführen, was du sicher weißt."
+            },
+            {
+              "titel": "Telos",
+              "text": "§ 242 StGB schützt das Eigentum – auch an Tieren. Ergebnis nach h.M.: Der Hund ist eine Sache."
+            }
+          ]
+        },
+        {
+          "art": "text",
+          "titel": "Die Grenze",
+          "text": "Jenseits des möglichen Wortsinns endet die Auslegung. Was dann folgt, ist Rechtsfortbildung, etwa eine Analogie. Im Strafrecht ist sie zulasten des Täters verboten (Art. 103 Abs. 2 GG). Hier bleibt die Auslegung im Wortsinn – deshalb ist das Ergebnis zulässig."
+        },
+        {
+          "art": "text",
+          "titel": "So schreibst du es",
+          "punkte": [
+            "Merkmal und mögliche Deutungen benennen.",
+            "Pro Methode ein Argument – keine Methode erzwingen.",
+            "Historische Argumente nicht erfinden, lieber weglassen.",
+            "Ergebnis festhalten und am Fall weiterprüfen."
+          ]
+        },
+        {
+          "art": "merke",
+          "titel": "Merksatz",
+          "text": "Auslegen heißt: Wortlaut, Systematik, Historie und Telos als Argumente nutzen – innerhalb des möglichen Wortsinns."
+        },
+        {
+          "art": "cta",
+          "titel": "Auslegung in drei Zügen",
+          "punkte": [
+            "Problem und Deutungen benennen",
+            "Methoden als Argumente nutzen",
+            "Wortlautgrenze beachten"
+          ],
+          "icons": [
+            "lupe",
+            "buch",
+            "stopp"
+          ]
+        }
+      ],
+      "caption": "Ist der Hund eine Sache? Für § 242 StGB lohnt sich die Auslegung in vier Zügen: Der Wortlaut erfasst jeden körperlichen Gegenstand, § 90a BGB betrifft das Zivilrecht und verweist selbst auf die Sachvorschriften, und der Zweck des Eigentumsschutzes spricht ebenfalls dafür. Die Grenze bleibt der mögliche Wortsinn – dahinter beginnt die Analogie, im Strafrecht zulasten des Täters verboten. Speichern für die nächste Klausur.",
+      "hashtags": [
+        "#jura",
+        "#jurastudium",
+        "#staatsexamen",
+        "#klausurtechnik",
+        "#auslegung",
+        "#methodenlehre",
+        "#klausurtraining",
+        "#jurastudent",
+        "#examensvorbereitung"
+      ],
+      "kurztitel": "Auslegung in vier Zügen: der Hund als Sache",
+      "coverText": "Methoden als Argumente",
+      "coverBadge": "Klausurtechnik",
+      "coverRegie": {
+        "charaktere": [
+          "flux",
+          "form7"
+        ],
+        "kernidee": "Eine Auslegungsfrage wird Schritt für Schritt mit vier Werkzeugen beantwortet – innerhalb eines klaren Zauns.",
+        "handlung": "{A} holds a friendly dog on a leash and points with his pointer at four different keys laid out on a table, while {B} hovers at the edge of the courtyard and traces the fence line.",
+        "hinweisRegie": "Place the note in the free space above the four keys, slightly tilted toward them, so it reads as the four steps without covering the dog, {A}'s pointer or the fence line.",
+        "alternative": "{B} places a small dog figure and a wooden block side by side on a scale, while {A} checks whether both fit through the same doorway frame."
+      },
+      "bildSzene": "four keys on table, dog on leash",
+      "bildSzeneAlt": "dog figure weighed against toy block",
+      "quellen": [
+        "§ 242 StGB",
+        "§ 90a BGB",
+        "Art. 103 Abs. 2 GG",
+        "Themenpool: methodik-936"
+      ],
+      "hookTyp": "zahl",
+      "hookMuster": "vier-zuege-am-beispiel",
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-25T13:01:03.613Z",
+      "fachStand": "redaktionell-2026-09-25"
+    },
+    "b2": {
+      "format": "spickzettel",
+      "fach": "assessorz",
+      "klausur": 1,
+      "fachLabel": "Zivilrechtliche Assessorklausur",
+      "themaId": "assessorz-821",
+      "slug": "2027-01-16-b2",
+      "folien": [
+        {
+          "art": "titel",
+          "titel": "Berufungsbegründung: Vier Inhalte, sonst unzulässig",
+          "titelZeilen": [
+            "Berufungs-",
+            "begründung: Vier",
+            "Inhalte, sonst",
+            "unzulässig"
+          ],
+          "coverBadge": "Spickzettel",
+          "coverText": "Fehlt einer, wird verworfen",
+          "coverBildAuslassen": true
+        },
+        {
+          "art": "text",
+          "titel": "Worum es geht",
+          "text": "Die Berufung ist fristgerecht eingelegt – und scheitert trotzdem, wenn die Begründung nicht den gesetzlichen Mindestinhalt hat. Dann verwirft das Berufungsgericht sie als unzulässig (§ 522 Abs. 1 ZPO), ohne in der Sache zu prüfen."
+        },
+        {
+          "art": "vergleich",
+          "titel": "Die Fristen",
+          "links": {
+            "titel": "Einlegung",
+            "punkte": [
+              "Ein Monat ab Zustellung des Urteils (§ 517 ZPO).",
+              "Beginn spätestens fünf Monate nach Verkündung.",
+              "Notfrist – nicht verlängerbar."
+            ]
+          },
+          "rechts": {
+            "titel": "Begründung",
+            "punkte": [
+              "Zwei Monate ab Zustellung (§ 520 II ZPO).",
+              "Beginn ebenfalls spätestens nach fünf Monaten.",
+              "Verlängerung auf Antrag möglich."
+            ]
+          }
+        },
+        {
+          "art": "schritte",
+          "titel": "Die vier Inhalte des § 520 Abs. 3 S. 2 ZPO",
+          "schritte": [
+            {
+              "titel": "Nr. 1: Berufungsanträge",
+              "text": "Inwieweit das Urteil angefochten wird und welche Abänderung du beantragst."
+            },
+            {
+              "titel": "Nr. 2: Rechtsverletzung",
+              "text": "Die Umstände, aus denen sich die Rechtsverletzung und ihre Erheblichkeit für das Urteil ergeben."
+            },
+            {
+              "titel": "Nr. 3: Zweifel an Feststellungen",
+              "text": "Konkrete Anhaltspunkte, die Zweifel an Richtigkeit oder Vollständigkeit der Feststellungen begründen."
+            },
+            {
+              "titel": "Nr. 4: Neues Vorbringen",
+              "text": "Neue Angriffs- und Verteidigungsmittel und die Tatsachen, aus denen sie nach § 531 Abs. 2 ZPO zuzulassen sind."
+            }
+          ]
+        },
+        {
+          "art": "text",
+          "titel": "Die typische Schwäche",
+          "text": "Pauschal auf den Vortrag der ersten Instanz verweisen. Die Begründung muss auf den Fall zugeschnitten sagen, was am Urteil falsch sein soll. Stützt das Erstgericht sein Ergebnis auf mehrere selbständig tragende Gründe, muss die Begründung jeden davon angreifen."
+        },
+        {
+          "art": "merke",
+          "titel": "Merksatz",
+          "text": "Anträge, Rechtsfehler, Zweifel an Feststellungen, neue Mittel mit Zulassungsgrund – und jeden tragenden Grund des Urteils angreifen."
+        },
+        {
+          "art": "cta",
+          "titel": "Berufungsbegründung in drei Fragen",
+          "punkte": [
+            "Frist gewahrt (§ 520 II ZPO)?",
+            "Alle vier Inhalte vorhanden?",
+            "Jeder tragende Grund angegriffen?"
+          ],
+          "icons": [
+            "kalender",
+            "ordner",
+            "zielscheibe"
+          ]
+        }
+      ],
+      "caption": "Berufung rechtzeitig eingelegt – und trotzdem als unzulässig verworfen? Das passiert, wenn die Begründung den Mindestinhalt des § 520 Abs. 3 S. 2 ZPO verfehlt: Anträge, Rechtsverletzung und ihre Erheblichkeit, konkrete Zweifel an den Feststellungen, neue Angriffsmittel mit Zulassungsgrund. Dazu die Fristen: ein Monat für die Einlegung, zwei Monate für die Begründung. Speichern für die nächste Anwaltsklausur.",
+      "hashtags": [
+        "#jura",
+        "#rechtsreferendariat",
+        "#zweitesstaatsexamen",
+        "#zivilrecht",
+        "#zpo",
+        "#berufung",
+        "#zivilprozessrecht",
+        "#referendariat",
+        "#examensvorbereitung"
+      ],
+      "kurztitel": "Berufungsbegründung: § 520 Abs. 3 ZPO",
+      "coverText": "Fehlt einer, wird verworfen",
+      "coverBadge": "Spickzettel",
+      "coverRegie": {
+        "charaktere": [
+          "form7",
+          "zylla"
+        ],
+        "kernidee": "Eine Berufungsbegründung braucht alle vier Pflichtinhalte, sonst öffnet sich die Tür nicht.",
+        "handlung": "{A} hovers beside a door with four keyholes, three already filled with glowing keys, while {B} searches her bag for the fourth.",
+        "hinweisRegie": "Place the note in the free space right next to the fourth, empty keyhole, slightly tilted toward it, so the missing piece reads as decisive without covering the three filled keyholes or {B}'s bag.",
+        "alternative": "{B} places four stamped sheets on a counter while {A} scans them and holds back the stamp because one sheet is blank."
+      },
+      "bildSzene": "four-slot lock, one key still missing",
+      "bildSzeneAlt": "checklist board with one empty slot",
+      "quellen": [
+        "§ 517 ZPO",
+        "§ 520 Abs. 2, 3 ZPO",
+        "§ 522 Abs. 1 ZPO",
+        "§ 531 Abs. 2 ZPO",
+        "Themenpool: assessorz-821"
+      ],
+      "hookTyp": "zahl",
+      "hookMuster": "vier-pflichtinhalte",
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-26T02:51:36.165Z",
+      "fachStand": "redaktionell-2026-09-25"
+    },
+    "b3": {
+      "format": "reel",
+      "layout": "erklaer",
+      "fach": "mindset",
+      "klausur": 0,
+      "fachLabel": "Kopfsache",
+      "themaId": "mindset-1",
+      "slug": "2027-01-16-b3",
+      "szenen": [
+        {
+          "art": "hook",
+          "nummer": null,
+          "titel": "Stumm geschaltet ist nicht weggelegt",
+          "unter": "Kopfsache · Konzentration",
+          "text": "Ein Handy in Reichweite verlangt ständig Entscheidungen – auch wenn es schweigt.",
+          "norm": null,
+          "icon": "telefon",
+          "sprecher": "Das Handy liegt nur daneben und zieht trotzdem Aufmerksamkeit. Stumm geschaltet heißt nicht weggelegt. Solange es in Reichweite ist, fragst du dich immer wieder, ob du kurz draufschaust. So kommst du aus der Falle.",
+          "marken": [
+            "stumm ≠ weg",
+            "Reichweite"
+          ]
+        },
+        {
+          "art": "schritt",
+          "nummer": 1,
+          "titel": "Handy aus dem Raum",
+          "text": "Nicht umdrehen, nicht nur stumm – in ein anderes Zimmer oder in die Jackentasche an der Garderobe.",
+          "norm": null,
+          "sprecher": "Schritt eins: Das Handy verlässt den Raum. Nicht umgedreht auf den Tisch, nicht nur stumm, sondern ins andere Zimmer oder in die Jacke an der Garderobe.",
+          "marken": [
+            "raus"
+          ]
+        },
+        {
+          "art": "schritt",
+          "nummer": 2,
+          "titel": "Jeder Block hat ein Ziel",
+          "text": "Ein Block, ein konkretes Ergebnis – etwa ein Schema aus dem Kopf können.",
+          "norm": null,
+          "sprecher": "Schritt zwei: Jeder Lernblock bekommt ein konkretes Ziel. Nicht einfach Sachenrecht, sondern zum Beispiel: Nach dem Block schreibe ich das Schema aus dem Kopf auf.",
+          "marken": [
+            "ein Ziel"
+          ]
+        },
+        {
+          "art": "schritt",
+          "nummer": 3,
+          "titel": "Pause fest einplanen",
+          "text": "Nach dem Block eine echte Pause – aufstehen, trinken, kurz raus. Das Handy nur hier.",
+          "norm": null,
+          "sprecher": "Schritt drei: Plan die Pause fest ein. Aufstehen, etwas trinken, kurz ans Fenster. Wenn du aufs Handy willst, dann hier und nicht mitten im Block.",
+          "marken": [
+            "Pause mit Plan"
+          ]
+        },
+        {
+          "art": "schritt",
+          "nummer": 4,
+          "titel": "Zwei Zeilen zum Schluss",
+          "text": "Was sitzt, was offen ist – dann weißt du, wo der nächste Block beginnt.",
+          "norm": null,
+          "sprecher": "Schritt vier: Am Ende des Blocks zwei Zeilen. Was sitzt, was noch offen ist. So startest du den nächsten Block ohne Suchen.",
+          "marken": [
+            "zwei Zeilen"
+          ]
+        },
+        {
+          "art": "punkt",
+          "nummer": null,
+          "titel": "Warum das trägt",
+          "text": "Einmal entscheiden statt hundertmal widerstehen.",
+          "norm": null,
+          "sprecher": "Warum das trägt: Liegt das Handy weg, musst du nicht hundertmal widerstehen. Du entscheidest einmal, am Anfang, und der Rest des Blocks gehört dem Stoff.",
+          "marken": [
+            "einmal entscheiden"
+          ]
+        },
+        {
+          "art": "merke",
+          "nummer": null,
+          "titel": "Die Kurzform",
+          "text": "Handy raus, Block mit Ziel, Pause mit Plan, zwei Zeilen zum Schluss.",
+          "norm": null,
+          "sprecher": "Merke: Handy raus, Block mit Ziel, Pause mit Plan und zwei Zeilen zum Schluss.",
+          "marken": [
+            "Umgebung zuerst"
+          ]
+        },
+        {
+          "art": "cta",
+          "nummer": null,
+          "titel": "Heute: ein Block, das Handy im Flur",
+          "text": "Speichern und heute ausprobieren.",
+          "norm": null,
+          "sprecher": "Speicher dir das Reel und probier es heute aus: ein Block, ein Ziel, das Handy im Flur.",
+          "marken": [
+            "heute testen"
+          ]
+        }
+      ],
+      "caption": "Stumm geschaltet ist nicht weggelegt: Solange das Handy in Reichweite liegt, fragst du dich immer wieder, ob du kurz draufschaust. Deshalb: Handy aus dem Raum, jeder Lernblock mit einem konkreten Ziel, die Pause fest eingeplant – und am Ende zwei Zeilen, was sitzt und was offen ist. Einmal entscheiden statt hundertmal widerstehen. Speichern und heute ausprobieren.",
+      "hashtags": [
+        "#jura",
+        "#jurastudium",
+        "#staatsexamen",
+        "#kopfsache",
+        "#lernplan",
+        "#konzentration",
+        "#jurastudent",
+        "#examensvorbereitung"
+      ],
+      "kurztitel": "Konzentration: das Handy aus dem Raum",
+      "titelZeilen": [
+        "Stumm geschaltet",
+        "ist nicht weggelegt"
+      ],
+      "coverText": "Umgebung schlägt Willenskraft",
+      "coverBadge": "Reel",
+      "coverRegie": {
+        "charaktere": [
+          "zylla",
+          "rex"
+        ],
+        "kernidee": "Wer das Handy aus dem Raum bringt, muss nicht ständig widerstehen.",
+        "handlung": "{A} slips a buzzing device into a coat hanging on a hook outside the door, while {B} sits at a desk inside with an open notebook.",
+        "hinweisRegie": "Place the note in the free space between the coat on the hook and the doorway, slightly tilted toward the coat pocket, so the device leaving the room reads as decisive without covering {B}'s notebook.",
+        "alternative": "{B} locks a small glowing device in a drawer and turns back to a stack of cards while {A} holds up a timer."
+      },
+      "bildSzene": "phone left in coat on hallway hook",
+      "bildSzeneAlt": "closed door, quiet desk, open notebook",
+      "quellen": [
+        "Themenpool: mindset-1"
+      ],
+      "hookTyp": "fehler",
+      "hookMuster": "nicht-klarstellung",
+      "coverBildAuslassen": true,
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-26T02:51:36.165Z",
+      "fachStand": "redaktionell-2026-09-25"
+    },
+    "s4": {
+      "slot": "s4",
+      "art": "frage",
+      "fach": "bgbat",
+      "klausur": 1,
+      "pairId": "bgbat-432",
+      "ueberzeile": "Prüfungsfrage BGB AT",
+      "titel": "V schließt im eigenen Namen ab, will aber für P handeln – erkennbar ist das nicht. Wer wird Vertragspartner?",
+      "optionen": [
+        "V selbst – sein Wille, für P zu handeln, zählt nicht",
+        "P, weil V für ihn handeln wollte",
+        "Niemand – V kann seine Erklärung wegen Irrtums anfechten"
+      ],
+      "richtig": 0,
+      "quellen": [
+        "§ 164 Abs. 1, 2 BGB",
+        "Themenpool: bgbat-432"
+      ],
+      "fachLabel": "BGB Allgemeiner Teil",
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-25T13:01:03.615Z",
+      "fachStand": "redaktionell-2026-09-25"
+    },
+    "s5": {
+      "slot": "s5",
+      "art": "antwort",
+      "fach": "bgbat",
+      "klausur": 1,
+      "pairId": "bgbat-432",
+      "ueberzeile": "Auflösung",
+      "titel": "V selbst – sein innerer Vertretungswille bleibt unbeachtlich",
+      "text": "Stellvertretung verlangt eine eigene Willenserklärung, die erkennbar im Namen des Vertretenen abgegeben wird (Offenkundigkeit, § 164 Abs. 1 BGB), und Vertretungsmacht. Tritt der Wille nicht erkennbar hervor, wird V selbst verpflichtet – anfechten kann er deshalb nicht (§ 164 Abs. 2 BGB). Ausnahmen: Geschäft für den, den es angeht; unternehmensbezogenes Geschäft.",
+      "norm": "§ 164 Abs. 1, 2 BGB",
+      "quellen": [
+        "§ 164 Abs. 1, 2 BGB",
+        "Themenpool: bgbat-432"
+      ],
+      "fachLabel": "BGB Allgemeiner Teil",
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-25T13:01:03.615Z",
+      "fachStand": "redaktionell-2026-09-25",
+      "optionen": [
+        "V selbst – sein Wille, für P zu handeln, zählt nicht",
+        "P, weil V für ihn handeln wollte",
+        "Niemand – V kann seine Erklärung wegen Irrtums anfechten"
+      ],
+      "richtig": 0
+    },
+    "s6": {
+      "slot": "s6",
+      "art": "norm",
+      "fach": "bereich",
+      "klausur": 1,
+      "pairId": "bereich-211",
+      "ueberzeile": "Norm des Tages",
+      "titel": "§ 812 Abs. 1 S. 1 Alt. 2 BGB: Eingriff statt Leistung",
+      "text": "Die Nichtleistungskondiktion erfasst Vermögensverschiebungen „in sonstiger Weise“. Wichtigster Fall ist die Eingriffskondiktion: Jemand nutzt oder verwertet, was nach dem Zuweisungsgehalt eines Rechts einem anderen gebührt. Wurde der Gegenstand geleistet, gilt grundsätzlich der Vorrang der Leistungsbeziehung. Weitere Fälle: Verwendungs- und Rückgriffskondiktion.",
+      "norm": "§ 812 Abs. 1 S. 1 Alt. 2 BGB",
+      "quellen": [
+        "§ 812 Abs. 1 S. 1 Alt. 2 BGB",
+        "Themenpool: bereich-211"
+      ],
+      "fachLabel": "Bereicherungsrecht",
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-25T13:01:03.615Z",
+      "fachStand": "redaktionell-2026-09-25"
+    },
+    "s7": {
+      "slot": "s7",
+      "art": "begriff",
+      "fach": "stpo",
+      "klausur": 2,
+      "pairId": "stpo-771",
+      "ueberzeile": "Begriff des Tages",
+      "titel": "Durchsuchung beim Verdächtigen: Anfangsverdacht genügt",
+      "text": "Beim Verdächtigen dürfen Wohnung, Räume, Person und Sachen durchsucht werden, um ihn zu ergreifen oder wenn zu vermuten ist, dass Beweismittel gefunden werden (§ 102 StPO). Nötig ist ein auf Tatsachen gestützter Anfangsverdacht. Anordnen darf grundsätzlich der Richter, bei Gefahr im Verzug auch StA und Ermittlungspersonen (§ 105 Abs. 1 StPO).",
+      "norm": "§§ 102, 105 StPO",
+      "quellen": [
+        "§ 102 StPO",
+        "§ 103 StPO",
+        "§ 105 StPO",
+        "Themenpool: stpo-771"
+      ],
+      "fachLabel": "Strafprozessrecht",
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-25T13:01:03.615Z",
+      "fachStand": "redaktionell-2026-09-25"
+    },
+    "s8": {
+      "slot": "s8",
+      "art": "fehler",
+      "fach": "strafat",
+      "klausur": 2,
+      "pairId": "strafat-922",
+      "ueberzeile": "Typischer Fehler",
+      "titel": "Schwere Folge beabsichtigt, aber ausgeblieben: Nur das Grunddelikt?",
+      "falsch": "Tritt die schwere Folge nicht ein, gibt es keine versuchte Erfolgsqualifikation – es bleibt beim Grunddelikt.",
+      "richtigText": "Will der Täter die schwere Folge, ist ihr Versuch strafbar: Die Erfolgsqualifikation bleibt Vorsatztat (§ 11 Abs. 2 StGB), § 18 StGB verlangt nur „wenigstens“ Fahrlässigkeit. Beispiel: A will O dauerhaft entstellen, O bleibt nur leicht verletzt – versuchte schwere Körperverletzung (§§ 226 Abs. 2, 22 StGB). Nicht verwechseln mit dem erfolgsqualifizierten Versuch.",
+      "quellen": [
+        "§ 18 StGB",
+        "§ 11 Abs. 2 StGB",
+        "§ 226 StGB",
+        "Themenpool: strafat-922"
+      ],
+      "fachLabel": "Strafrecht AT",
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-25T13:01:03.615Z",
+      "fachStand": "redaktionell-2026-09-25"
+    },
+    "s9": {
+      "slot": "s9",
+      "art": "tipp",
+      "fach": "famerb",
+      "klausur": 1,
+      "pairId": "famerb-258",
+      "ueberzeile": "Klausurtipp Erbrecht",
+      "titel": "Gesetzliche Erbfolge: erst den Ehegatten, dann die Verwandten",
+      "text": "Bestimme zuerst den Erbteil des Ehegatten: neben Kindern ein Viertel (§ 1931 Abs. 1 BGB), bei Zugewinngemeinschaft plus ein Viertel (§ 1371 Abs. 1 BGB). Den Rest verteilst du nach Ordnungen (§§ 1924 ff. BGB); die nähere Ordnung schließt entferntere aus (§ 1930 BGB). Beispiel: Ehefrau und zwei Kinder – Ehefrau 1/2, Kinder je 1/4.",
+      "quellen": [
+        "§ 1924 BGB",
+        "§ 1930 BGB",
+        "§ 1931 BGB",
+        "§ 1371 Abs. 1 BGB",
+        "Themenpool: famerb-258"
+      ],
+      "fachLabel": "Familien-/Erbrecht",
+      "freigabeBetreiber": false,
+      "vorproduktionStatus": "review",
+      "textProviderKostenUsd": 0,
+      "faktencheckProviderKostenUsd": 0,
+      "bildStatus": "bewusst-ausgelassen",
+      "manuellGeprueft": true,
+      "regelGeprueft": true,
+      "finalisiertVon": "chat-vorproduktion",
+      "finalisiertAm": "2026-09-25T13:01:03.615Z",
+      "fachStand": "redaktionell-2026-09-25"
+    }
+  },
+  "hookOptimierung": {
+    "quelle": "state/ledger.json",
+    "stand": "2026-09-25",
+    "regel": "Fehler-Hook bevorzugt (echter, belegbarer Irrtum), Zahl nur bei realer 2–6-Punkte-Struktur, Frage nur konkret; keine Aussage-Hooks, kein Clickbait."
+  },
+  "renderVorschau": {
+    "status": "ausstehend",
+    "coverbilder": false,
+    "charakterLayer": "spaeter",
+    "reelLayout": "erklaer",
+    "audio": "piper-offline",
+    "providerKostenUsd": 0
+  },
+  "liveRegel": {
+    "veroeffentlichen": false,
+    "freigabeErforderlich": true
+  },
+  "repoQuelle": {
+    "pfad": "vorproduktion/2027-01-16.json",
+    "sha256": "603cc89fdb52b991444702651906aeaeaa119a2708a0c519458d7cd72c22f9b2",
+    "uebernommenAm": "2027-01-02T07:47:24.480Z"
+  }
+}
